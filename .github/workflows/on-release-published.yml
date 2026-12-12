@@ -38,11 +38,11 @@ jobs:
         with:
           plugin_version_number: ${{ github.ref_name }}
       - name: Authenticate with GCS
-        uses: google-github-actions/auth@6fc4af4b145ae7821d527454aa9bd537d1f2dc5f #v2.1.7
+        uses: google-github-actions/auth@c200f3691d83b41bf9bbd8638997a462592937ed # v2.1.13
         with:
           credentials_json: ${{ env.GCS_PLUGIN_PUBLISHER_SERVICE_ACCOUNT_JSON }}
       - name: Publish plugin artifact to GCS
-        uses: google-github-actions/upload-cloud-storage@386ab77f37fdf51c0e38b3d229fad286861cc0d0 #v2.2.1
+        uses: google-github-actions/upload-cloud-storage@c0f6160ff80057923ff50e5e567695cea181ec23 # v2.2.4
         with:
           path: grafana-plugin/${{ steps.build-sign-and-package-plugin.outputs.artifact_filename }}
           destination: grafana-oncall-app/releases
