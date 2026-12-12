@@ -16,12 +16,12 @@ dependencies:
   version: 16.13.2
 - name: grafana
   repository: https://grafana.github.io/helm-charts
-  version: 8.4.6
+  version: 8.4.9
 - name: ingress-nginx
   repository: https://kubernetes.github.io/ingress-nginx
   version: 4.1.4
 - name: prometheus
   repository: https://prometheus-community.github.io/helm-charts
   version: 25.8.2
-digest: sha256:afc88eda236fdd89ae79854d5fba902f7cda52ea640df123f30d9e5d9698d128
-generated: "2025-10-24T11:19:37.530187+01:00"
+digest: sha256:41765563f1224a9b4306635c44f4f19062db7436f81e48f5f565da3f4e9df120
+generated: "2026-12-12T21:08:25.266179384Z"
