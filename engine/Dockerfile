@@ -1,4 +1,4 @@
-FROM python:3.12.11-alpine3.21 AS base
+FROM python:3.12.12-alpine3.21@sha256:d4f9227f21409479c7fe92288f2e40b1a56ae591c8ad3b5446dfeaef90f67857 AS base
 ARG TARGETPLATFORM
 
 # Create a group and user to run an app
