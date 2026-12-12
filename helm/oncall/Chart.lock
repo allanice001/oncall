@@ -4,7 +4,7 @@ dependencies:
   version: v1.8.0
 - name: mariadb
   repository: https://charts.bitnami.com/bitnami
-  version: 23.2.1
+  version: 23.2.4
 - name: postgresql
   repository: https://charts.bitnami.com/bitnami
   version: 11.9.10
@@ -23,5 +23,5 @@ dependencies:
 - name: prometheus
   repository: https://prometheus-community.github.io/helm-charts
   version: 25.8.2
-digest: sha256:afc88eda236fdd89ae79854d5fba902f7cda52ea640df123f30d9e5d9698d128
-generated: "2025-10-24T11:19:37.530187+01:00"
+digest: sha256:7e4438f8d25d4008be878322274bf44c10b6eff34e4f6f4dba7a5aa4c4ef36d8
+generated: "2026-12-12T21:09:35.934867604Z"
