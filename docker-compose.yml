@@ -16,7 +16,7 @@ x-environment: &oncall-environment
 
 services:
   engine:
-    image: grafana/oncall
+    image: grafana/oncall@sha256:9abc7342e10022da5893867789a91112fe366b3cd064a07a32d752f9de395fe5
     restart: always
     ports:
       - "8080:8080"
@@ -31,7 +31,7 @@ services:
         condition: service_healthy
 
   celery:
-    image: grafana/oncall
+    image: grafana/oncall@sha256:9abc7342e10022da5893867789a91112fe366b3cd064a07a32d752f9de395fe5
     restart: always
     command: sh -c "./celery_with_exporter.sh"
     environment: *oncall-environment
@@ -44,7 +44,7 @@ services:
         condition: service_healthy
 
   oncall_db_migration:
-    image: grafana/oncall
+    image: grafana/oncall@sha256:9abc7342e10022da5893867789a91112fe366b3cd064a07a32d752f9de395fe5
     command: python manage.py migrate --noinput
     environment: *oncall-environment
     volumes:
@@ -54,7 +54,7 @@ services:
         condition: service_healthy
 
   redis:
-    image: redis:7.0.15
+    image: redis:7.0.15@sha256:352c1fdadc91926edda08f45aeb3f27f37194c2f14101229c0523a11195c96e3
     restart: always
     expose:
       - 6379
@@ -72,7 +72,7 @@ services:
       retries: 10
 
   prometheus:
-    image: prom/prometheus
+    image: prom/prometheus@sha256:a6f2ddb4d32d78318cb4b13444db5bc15121785be19b74599ae1067a9a20761c
     hostname: prometheus
     restart: always
     ports:
