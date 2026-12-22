@@ -1,7 +1,7 @@
 dependencies:
 - name: cert-manager
   repository: https://charts.jetstack.io
-  version: v1.8.0
+  version: v1.22.0
 - name: mariadb
   repository: https://charts.bitnami.com/bitnami
   version: 23.2.1
@@ -23,5 +23,5 @@ dependencies:
 - name: prometheus
   repository: https://prometheus-community.github.io/helm-charts
   version: 25.8.2
-digest: sha256:afc88eda236fdd89ae79854d5fba902f7cda52ea640df123f30d9e5d9698d128
-generated: "2025-10-24T11:19:37.530187+01:00"
+digest: sha256:ff90269ca7c3aa15caccb2adf1d92f3d280c1ee191bdb4c1ebd5c38281c22658
+generated: "2026-12-22T23:46:47.139160292Z"
