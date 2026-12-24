@@ -10,7 +10,7 @@ dependencies:
   version: 11.9.10
 - name: rabbitmq
   repository: https://charts.bitnami.com/bitnami
-  version: 12.0.0
+  version: 12.15.0
 - name: redis
   repository: https://charts.bitnami.com/bitnami
   version: 16.13.2
@@ -23,5 +23,5 @@ dependencies:
 - name: prometheus
   repository: https://prometheus-community.github.io/helm-charts
   version: 25.8.2
-digest: sha256:afc88eda236fdd89ae79854d5fba902f7cda52ea640df123f30d9e5d9698d128
-generated: "2025-10-24T11:19:37.530187+01:00"
+digest: sha256:abade14bb9830029655308c26435c01835fc1198361c89c2c1af1bca869c3fd6
+generated: "2026-12-24T22:36:32.751374927Z"
